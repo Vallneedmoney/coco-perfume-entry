@@ -1,6 +1,7 @@
 import os
 
 # Lychee-Lift: split-dose citrus keeps the opening sparkling.
+# Extra lychee in the heart keeps the May rose bright, not powdery.
 
 ENTRY = """Lychee-Lift, Coco Mademoiselle-inspired (10ml spray, ready tonight)
 Need: 10ml glass spray bottle, dropper, teaspoon; perfumer's alcohol or high-proof vodka; distilled water; craft-shop fragrance oils. No heat.
